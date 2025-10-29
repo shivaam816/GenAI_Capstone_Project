@@ -1,5 +1,12 @@
 # Loan Navigator Agent Suite (Shivam Edition)
 
+## Team 2:
+- Abhishek Prasad
+- Badatala Vijay Kumar
+- Lakshmi Narayan S
+- Madhanlal Vannu
+- Shivam Dalvi
+
 Multi-agent AI system for BlueLoans4all — automates loan support queries.
 
 ## Agents
