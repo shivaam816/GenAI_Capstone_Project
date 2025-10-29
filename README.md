@@ -1,4 +1,4 @@
-# Loan Navigator Agent Suite (Shivam Edition)
+# Loan Navigator Agent Suite
 
 ## Team 2:
 - Abhishek Prasad
