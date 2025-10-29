@@ -1,0 +1,17 @@
+[
+  {
+    "query": "What is my current EMI amount for loan ID 10245?"
+  },
+  {
+    "query": "Can I make a prepayment this month and how will it affect my tenure?"
+  },
+  {
+    "query": "Am I eligible for a top-up loan based on my repayment history?"
+  },
+  {
+    "query": "What are the RBI rules for early prepayment on microloans?"
+  },
+  {
+    "query": "Please simulate what happens if I prepay \u20b910,000 on my next EMI."
+  }
+]

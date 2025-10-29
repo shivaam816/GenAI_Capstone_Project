@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+google-cloud-aiplatform
+google-cloud-secret-manager
+langchain
+langgraph
+pinecone-client
+mlflow
+pandas
+numpy
+pyyaml
